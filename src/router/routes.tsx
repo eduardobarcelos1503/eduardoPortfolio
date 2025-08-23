@@ -6,6 +6,7 @@ import Blog from '../pages/Blog';
 import BlogPost from '../pages/BlogPost';
 import Projects from '../pages/Projects';
 import ProjectDetail from '../pages/ProjectDetail';
+import Contact from '../pages/Contact';
 
 export const router = createBrowserRouter([
   {
@@ -35,6 +36,10 @@ export const router = createBrowserRouter([
       {
         path: 'projects/:slug',
         element: <ProjectDetail />,
+      },
+         {
+        path: 'contact',
+        element: <Contact />,
       },
     ],
   },
