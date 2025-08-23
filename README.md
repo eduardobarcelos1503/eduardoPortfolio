@@ -4,6 +4,13 @@ O **MTP Portfolio Template – Creative Space** é um template para sites de por
 Nesta fase não há back-end: os dados são consumidos de arquivos **JSON** servidos como estáticos (simulando uma API).  
 O projeto é responsivo (desktop e mobile), utiliza **React Router** para navegação, **Framer Motion** para animações e **Cypress** para testes E2E.
 
+
+https://github.com/user-attachments/assets/ab965b7f-f060-4661-b84d-530e3d65e8e0
+
+
+https://github.com/user-attachments/assets/28245f3f-88a4-4f1c-8762-8d20438ca269
+
+
 ## Stack
 - **Core:** React 18, TypeScript, Vite  
 - **UI:** Ant Design (+ CSS Modules ou Styled Components)  
@@ -32,4 +39,6 @@ Por padrão, o projeto inclui um conjunto de tokens de cor e diretrizes de desig
 
 
 Para customizar, altere os tokens definidos em `src/App.css` ou adicione novos conforme necessário.
+
+
 
