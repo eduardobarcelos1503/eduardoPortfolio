@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Vida de Programador",
+    "excerpt": "Relatos e aprendizados do cotidiano de quem vive de código.",
+    "image": "/src/assets/photoprofile.png"
+  },
+  {
+    "id": 2,
+    "title": "Universo Geek",
+    "excerpt": "Filmes, jogos e curiosidades que inspiram criatividade.",
+    "image": "/src/assets/bookblog.png"
+  },
+  {
+    "id": 3,
+    "title": "Tecnologia e Sociedade",
+    "excerpt": "Reflexões sobre como a inovação muda nosso dia a dia.",
+    "image": "/src/assets/photoprofile.png"
+  },
+  {
+    "id": 4,
+    "title": "Use este espaço",
+    "excerpt": "Nos cards desta página você pode escrever assuntos do seu interesse.",
+    "image": "/src/assets/photoprofile.png"
+  }
+]
