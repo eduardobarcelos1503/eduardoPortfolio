@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "slug": "iot-home-system",
+    "title": "Sistema IoT para Casas",
+    "description": "Exemplo de projeto que integra sensores e atuadores para automação residencial.",
+    "techs": ["Arduino", "React"],
+    "status": "em_andamento",
+    "image": "/src/assets/lightproject.png",
+    "repoUrl": "https://github.com/seuusuario/iot-home-system",
+    "demoUrl": null
+  },
+  {
+    "id": 2,
+    "slug": "gerenciador-de-projetos",
+    "title": "Gerenciador de Projetos",
+    "description": "Aplicação web para organizar tarefas e equipes de desenvolvimento.",
+    "techs": ["Node.js", "TypeScript", "PostgreSQL"],
+    "status": "concluido",
+    "image": "/src/assets/lightproject.png",
+    "repoUrl": "https://github.com/seuusuario/gerenciador-projetos",
+    "demoUrl": "https://seu-demo.com"
+  },
+  {
+    "id": 3,
+    "slug": "controlador-industrial",
+    "title": "Controlador Industrial",
+    "description": "Protótipo de controlador para monitorar processos e equipamentos.",
+    "techs": ["Python", "Raspberry Pi"],
+    "status": "em_andamento",
+    "image": "/src/assets/lightproject.png",
+    "repoUrl": "https://github.com/seuusuario/controlador-industrial",
+    "demoUrl": null
+  }
+]
