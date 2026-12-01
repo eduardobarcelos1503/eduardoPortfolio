@@ -4,7 +4,7 @@ import { Menu, X, Send } from 'lucide-react';
 import { Button } from './ui/FCButton';
 import { cn } from '../lib/utils';
 import { motion, AnimatePresence } from 'framer-motion';
-import logoImage from '../assets/logo.png';
+import logoImage from '../assets/logoE_B.png';
 
 const navigation = [
   { name: 'HOME', href: '/' },

@@ -6,7 +6,8 @@ import { Card, CardContent } from '../components/ui/FCCard';
 import { Button } from '../components/ui/FCButton';
 import { apiService, Post, Project } from '../services/api';
 import logoImage from '../assets/logo.png';
-import photoprofileImage from '../assets/photoprofile.png';
+import logoImageEB from '../assets/logoE_B.png';
+import photoprofileImage from '../assets/logo_eduardo_barcelos/screen.png';
 import coffeeImage from '../assets/coffe.png';
 import bookblogImage from '../assets/bookblog.png';
 import lightprojectImage from '../assets/lightproject.png';
@@ -40,7 +41,7 @@ export const Home: React.FC = () => {
             className="flex justify-center"
           >
             <img 
-              src={logoImage} 
+              src={logoImageEB} 
               alt="FC Creative Space" 
               className="h-32 w-auto md:h-40 fc-glow"
             />

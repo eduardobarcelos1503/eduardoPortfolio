@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Youtube, Linkedin, MessageCircle, Github } from 'lucide-react';
-import logoImage from '../assets/logo.png';
+import logoImage from '../assets/logoE_B.png';
 
 const socialLinks = [
   {
@@ -92,7 +92,7 @@ export const Footer: React.FC = () => {
         </div>
         <div className="mt-8 pt-8 border-t border-border">
           <p className="text-center text-muted-foreground text-sm">
-            © 2025 Seu Nome. Todos os direitos reservados.
+            © 2026 Eduardo Barcelos Viana. Todos os direitos reservados.
           </p>
         </div>
       </div>

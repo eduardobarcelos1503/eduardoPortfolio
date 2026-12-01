@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Coffee, Code, Heart, Users } from 'lucide-react';
 import { Card, CardContent } from '../components/ui/FCCard';
-import photoprofileImage from '../assets/photoprofile.png';
+import photoprofileImage from '../assets/logoE_B.png';
 import coffeeImage from '../assets/coffe.png';
 
 const skills = [
@@ -254,15 +254,15 @@ export const About: React.FC = () => {
                 <CardContent className="p-6">
                   <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
                     <div>
-                      <h3 className="text-xl font-semibold">Pós-graduação em Arquitetura de Software</h3>
-                      <p className="text-primary font-medium">Em andamento</p>
+                      <h3 className="text-xl font-semibold">Graduação em Engenharia de Software</h3>
+                      <p className="text-primary font-medium">Católica SC</p>
                     </div>
                     <span className="text-sm text-muted-foreground bg-muted px-3 py-1 rounded-full mt-2 md:mt-0 self-start">
-                      2024 - 2025
+                      2026 - Em andamento
                     </span>
                   </div>
                   <p className="text-muted-foreground">
-                    Especialização em design de sistemas escaláveis, microserviços e arquiteturas modernas.
+                    Engenharia de Software, Análise de Requisitos, Modelagem de Sistemas e Banco de Dados.
                   </p>
                 </CardContent>
               </Card>
@@ -277,15 +277,15 @@ export const About: React.FC = () => {
                 <CardContent className="p-6">
                   <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
                     <div>
-                      <h3 className="text-xl font-semibold">Engenharia de Computação</h3>
-                      <p className="text-primary font-medium">UNIVESP</p>
+                      <h3 className="text-xl font-semibold">Técnico em Desenvolvimento de Sistemas</h3>
+                      <p className="text-primary font-medium">SENAI</p>
                     </div>
                     <span className="text-sm text-muted-foreground bg-muted px-3 py-1 rounded-full mt-2 md:mt-0 self-start">
-                      2018 - 2022
+                      2023 - 2024
                     </span>
                   </div>
                   <p className="text-muted-foreground">
-                    Formação sólida em fundamentos da computação, sistemas embarcados e desenvolvimento de software.
+                    Desenvolvimento de Sistenas, Protótipos e Programação Mobile.
                   </p>
                 </CardContent>
               </Card>

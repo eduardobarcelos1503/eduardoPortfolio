@@ -4,7 +4,7 @@ import { Send, Mail, MessageCircle, Linkedin, Github, Youtube, CheckCircle } fro
 import { Card, CardContent } from '../components/ui/FCCard';
 import { Button } from '../components/ui/FCButton';
 import { useAnalytics } from '../services/analytics';
-import profileImage from '../assets/profile.png';
+import profileImage from '../assets/logoE_B.png';
 
 interface FormData {
   name: string;
