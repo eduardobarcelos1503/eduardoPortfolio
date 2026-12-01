@@ -14,11 +14,6 @@ O projeto é responsivo (desktop e mobile), utiliza **React Router** para navega
 - **Animações:** Framer Motion  
 - **HTTP (mock):** Axios para ler JSON estático em `/data/*.json`  
 
-## Como rodar localmente
-```bash
-pnpm install
-pnpm run dev --host
-```
 
 ## Identidade Visual & Racional de Design
 A identidade visual pode ser personalizada por quem for utilizar o template.  
