@@ -5,11 +5,6 @@ Nesta fase não há back-end: os dados são consumidos de arquivos **JSON** serv
 O projeto é responsivo (desktop e mobile), utiliza **React Router** para navegação, **Framer Motion** para animações e **Cypress** para testes E2E.
 
 
-https://github.com/user-attachments/assets/ab965b7f-f060-4661-b84d-530e3d65e8e0
-
-
-https://github.com/user-attachments/assets/28245f3f-88a4-4f1c-8762-8d20438ca269
-
 
 ## Stack
 - **Core:** React 18, TypeScript, Vite  
