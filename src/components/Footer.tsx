@@ -5,26 +5,14 @@ import logoImage from '../assets/logoE_B.png';
 
 const socialLinks = [
   {
-    name: 'YouTube',
-    href: 'https://youtube.com/seu-canal',
-    icon: Youtube,
-    color: 'hover:text-red-500',
-  },
-  {
     name: 'LinkedIn',
-    href: 'https://linkedin.com/in/seu-perfil',
+    href: 'https://linkedin.com/in/eduardoviana-1503',
     icon: Linkedin,
     color: 'hover:text-blue-500',
   },
   {
-    name: 'WhatsApp',
-    href: 'https://wa.me/seu-numero',
-    icon: MessageCircle,
-    color: 'hover:text-green-500',
-  },
-  {
     name: 'GitHub',
-    href: 'https://github.com/seuusuario',
+    href: 'https://www.github.com/eduardobarcelos1503/',
     icon: Github,
     color: 'hover:text-gray-400',
   },
@@ -50,8 +38,7 @@ export const Footer: React.FC = () => {
               />
             </Link>
             <p className="text-muted-foreground text-sm max-w-md">
-              Espaço criativo para apresentar seus projetos e ideias.
-              Personalize esta descrição com as informações que desejar.
+              Desenvolvedor de software em evolução. Busco transformar desafios em soluções eficientes por meio da programação e do desenvolvimento de sistemas.
             </p>
           </div>
           <div>

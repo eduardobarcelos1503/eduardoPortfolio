@@ -53,10 +53,10 @@ export const Home: React.FC = () => {
             className="space-y-6"
           >
             <h1 className="text-4xl md:text-6xl font-bold">
-              Aqui você descreve um título
+              Eduardo Barcelos
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto">
-              Subtítulo para descrever sobre seu perfil ou trabalho
+              Desenvolvedor Full-Stack em aprendizagem contínua
             </p>
           </motion.div>
           <motion.div
@@ -260,13 +260,13 @@ export const Home: React.FC = () => {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <h2 className="text-3xl font-bold fc-gradient-text mb-8">Vamos conversar?</h2>
+            <h2 className="text-3xl font-bold fc-gradient-text mb-8">Vamos construir algo juntos?</h2>
             <p className="text-muted-foreground mb-8">
               Envie uma mensagem ou conecte-se nas redes sociais
             </p>
             <Link to="/contact">
               <Button variant="primary" size="lg">
-                Entre em contato para parcerias
+                Entre em contato para conversar
                 <ArrowRight className="w-4 h-4 ml-2" />
               </Button>
             </Link>
