@@ -6,7 +6,7 @@ import logoImage from '../assets/logoE_B.png';
 const socialLinks = [
   {
     name: 'LinkedIn',
-    href: 'https://linkedin.com/in/eduardoviana-1503',
+    href: 'https://linkedin.com/in/eduardo-viana1503',
     icon: Linkedin,
     color: 'hover:text-blue-500',
   },

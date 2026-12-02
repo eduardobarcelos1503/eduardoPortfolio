@@ -17,7 +17,7 @@
     "description": "Landing page web para a empresa Rei dedetizadora.",
     "techs": ["Node.js", "TypeScript"],
     "status": "concluido",
-    "image": "/src/assets/lightproject.png",
+    "image": "/src/assets/reiLogo.png",
     "repoUrl": "https://github.com/seuusuario/gerenciador-projetos",
     "demoUrl": "https://reidedetizadora.com.br"
   },

@@ -9,8 +9,10 @@ import logoImage from '../assets/logo.png';
 import logoImageEB from '../assets/logoE_B.png';
 import photoprofileImage from '../assets/logo_eduardo_barcelos/screen.png';
 import coffeeImage from '../assets/coffe.png';
+import rioluImage from '../assets/pokemons/riolu.png';
 import bookblogImage from '../assets/bookblog.png';
 import lightprojectImage from '../assets/lightproject.png';
+import reiLogoImage from '../assets/reiLogo.png';
 
 export const Home: React.FC = () => {
   const [posts, setPosts] = useState<Post[]>([]);
@@ -87,9 +89,7 @@ export const Home: React.FC = () => {
                   alt="Foto de perfil"
                   className="rounded-2xl shadow-2xl max-w-sm w-full"
                 />
-                <div className="absolute -bottom-4 -right-4 bg-secondary p-3 rounded-full">
-                  <Coffee className="w-6 h-6 text-secondary-foreground" />
-                </div>
+                
               </div>
             </motion.div>
             <motion.div
@@ -100,18 +100,16 @@ export const Home: React.FC = () => {
             >
               <div className="flex items-center space-x-3">
                 <img 
-                  src={coffeeImage} 
-                  alt="Coffee" 
-                  className="w-8 h-8"
+                  src={rioluImage} 
+                  alt="Riolu" 
+                  className="w-15 h-15"
                 />
-                <h2 className="text-3xl font-bold fc-gradient-text">Titulo </h2>
+                <h2 className="text-3xl font-bold fc-gradient-text">Quem sou eu</h2>
               </div>
               
               <div className="space-y-4 text-muted-foreground">
                 <p>
-                  Aqui você descreve o seu perfil profissional ou pessoal,
-                  podendo incluir formação, habilidades, certificações e
-                  serviços oferecidos.
+                 Sou desenvolvedor de software e transformo suas ideias em produtos digitais que funcionam bem e são agradáveis de usar. Foco em código limpo, performance e boa experiência para o usuário. Estou sempre aprendendo e buscando novos desafios.
                 </p>
               </div>
 
@@ -158,7 +156,7 @@ export const Home: React.FC = () => {
                   <Card variant="project" className="h-full">
                     <div className="aspect-video bg-gradient-to-br from-primary/20 to-secondary/20 flex items-center justify-center">
                       <img 
-                        src={lightprojectImage} 
+                        src={reiLogoImage} 
                         alt={project.title} 
                         className="w-16 h-16 opacity-60"
                       />
