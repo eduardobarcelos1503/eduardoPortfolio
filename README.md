@@ -1,14 +1,9 @@
-# MTP Portfolio Template – Creative Space
+# Eduardo Portfolio
 
-O **MTP Portfolio Template – Creative Space** é um template para sites de portfólio pessoal, desenvolvido em **React + TypeScript** e **Ant Design**. O foco está em componentização, escalabilidade e acessibilidade.  
+O **Eduardo Portfolio** é um site de portfólio pessoal, desenvolvido em **React + TypeScript** e **Ant Design**. 
 Nesta fase não há back-end: os dados são consumidos de arquivos **JSON** servidos como estáticos (simulando uma API).  
 O projeto é responsivo (desktop e mobile), utiliza **React Router** para navegação, **Framer Motion** para animações e **Cypress** para testes E2E.
 
-
-https://github.com/user-attachments/assets/ab965b7f-f060-4661-b84d-530e3d65e8e0
-
-
-https://github.com/user-attachments/assets/28245f3f-88a4-4f1c-8762-8d20438ca269
 
 
 ## Stack
@@ -19,11 +14,6 @@ https://github.com/user-attachments/assets/28245f3f-88a4-4f1c-8762-8d20438ca269
 - **Animações:** Framer Motion  
 - **HTTP (mock):** Axios para ler JSON estático em `/data/*.json`  
 
-## Como rodar localmente
-```bash
-pnpm install
-pnpm run dev --host
-```
 
 ## Identidade Visual & Racional de Design
 A identidade visual pode ser personalizada por quem for utilizar o template.  
