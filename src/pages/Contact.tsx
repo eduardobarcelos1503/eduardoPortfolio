@@ -20,29 +20,22 @@ interface FormErrors {
 
 const socialLinks = [
   {
-    name: 'YouTube',
-    href: 'https://youtube.com/seu-canal',
-    icon: Youtube,
-    color: 'hover:text-red-500',
-    description: 'Compartilhe conteúdo sobre tecnologia e carreira',
-  },
-  {
     name: 'LinkedIn',
-    href: 'https://linkedin.com/in/seu-perfil',
+    href: 'https://linkedin.com/in/eduardo-viana1503',
     icon: Linkedin,
     color: 'hover:text-blue-500',
     description: 'Conecte-se profissionalmente',
   },
   {
     name: 'WhatsApp',
-    href: 'https://wa.me/seu-numero',
+    href: 'https://wa.me/41987988646',
     icon: MessageCircle,
     color: 'hover:text-green-500',
     description: 'Conversa rápida e direta',
   },
   {
     name: 'GitHub',
-    href: 'https://github.com/seuusuario',
+    href: 'https://github.com/eduardobarcelos1503',
     icon: Github,
     color: 'hover:text-gray-400',
     description: 'Veja projetos e código',

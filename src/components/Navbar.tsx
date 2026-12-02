@@ -8,7 +8,6 @@ import logoImage from '../assets/logoE_B.png';
 
 const navigation = [
   { name: 'HOME', href: '/' },
-  { name: 'BLOG', href: '/blog' },
   { name: 'PROJETOS', href: '/projects' },
 ];
 

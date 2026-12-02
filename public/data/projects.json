@@ -12,14 +12,14 @@
   },
   {
     "id": 2,
-    "slug": "gerenciador-de-projetos",
-    "title": "Gerenciador de Projetos",
-    "description": "Aplicação web para organizar tarefas e equipes de desenvolvimento.",
-    "techs": ["Node.js", "TypeScript", "PostgreSQL"],
+    "slug": "rei-dedetizadora",
+    "title": "Rei dedetizadora",
+    "description": "Landing page web para a empresa Rei dedetizadora.",
+    "techs": ["Node.js", "TypeScript"],
     "status": "concluido",
     "image": "/src/assets/lightproject.png",
     "repoUrl": "https://github.com/seuusuario/gerenciador-projetos",
-    "demoUrl": "https://seu-demo.com"
+    "demoUrl": "https://reidedetizadora.com.br"
   },
   {
     "id": 3,
