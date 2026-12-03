@@ -13,6 +13,7 @@ import rioluImage from '../assets/pokemons/riolu.png';
 import bookblogImage from '../assets/bookblog.png';
 import lightprojectImage from '../assets/lightproject.png';
 import reiLogoImage from '../assets/reiLogo.png';
+import WaterShurikenCards from '../components/ui/WaterShurikenCards';
 
 export const Home: React.FC = () => {
   const [posts, setPosts] = useState<Post[]>([]);
@@ -123,7 +124,7 @@ export const Home: React.FC = () => {
           </div>
         </div>
       </section>
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-card/50">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-card/50 overflow-hidden">
         <div className="max-w-6xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -144,14 +145,9 @@ export const Home: React.FC = () => {
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-            {projects.map((project, index) => (
-              <motion.div
-                key={project.id}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8, delay: index * 0.1 }}
-              >
+          <WaterShurikenCards className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+            {projects.map((project) => (
+              <div key={project.id} className="h-full">
                 <Link to={`/projects/${project.slug}`}>
                   <Card variant="project" className="h-full">
                     <div className="aspect-video bg-gradient-to-br from-primary/20 to-secondary/20 flex items-center justify-center">
@@ -173,9 +169,9 @@ export const Home: React.FC = () => {
                     </CardContent>
                   </Card>
                 </Link>
-              </motion.div>
+              </div>
             ))}
-          </div>
+          </WaterShurikenCards>
 
           <div className="text-center">
             <Link to="/projects">
