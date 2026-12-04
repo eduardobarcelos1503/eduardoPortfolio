@@ -16,7 +16,7 @@ export const ProjectDetail: React.FC = () => {
   useEffect(() => {
     const loadProject = async () => {
       if (!slug) return;
-      
+
       try {
         const projectData = await apiService.getProjectBySlug(slug);
         setProject(projectData);
@@ -78,11 +78,11 @@ export const ProjectDetail: React.FC = () => {
               transition={{ duration: 0.8 }}
             >
               <div className="aspect-video bg-gradient-to-br from-primary/20 to-secondary/20 rounded-lg flex items-center justify-center" style={{ background: project.background }}>
-                <img 
-                  src={project.image || lightprojectImage} 
-                  alt={project.title} 
+                <img
+                  src={project.image || lightprojectImage}
+                  alt={project.title}
                   className="w-32 h-32 opacity-60"
-                        style={{ width: `${8 * (project.imageScale ?? 1)}rem`, height: `${8 * (project.imageScale ?? 1)}rem`, objectFit: 'contain' }}
+                  style={{ width: `${8 * (project.detailImageScale ?? project.imageScale ?? 1)}rem`, height: `${8 * (project.detailImageScale ?? project.imageScale ?? 1)}rem`, objectFit: 'contain' }}
                 />
               </div>
             </motion.div>
@@ -103,9 +103,9 @@ export const ProjectDetail: React.FC = () => {
               </div>
               <div className="flex flex-col sm:flex-row gap-4">
                 {project.demoUrl && (
-                  <a 
-                    href={project.demoUrl} 
-                    target="_blank" 
+                  <a
+                    href={project.demoUrl}
+                    target="_blank"
                     rel="noopener noreferrer"
                   >
                     <Button variant="primary" size="lg" className="w-full sm:w-auto">
@@ -114,11 +114,11 @@ export const ProjectDetail: React.FC = () => {
                     </Button>
                   </a>
                 )}
-                
+
                 {project.repoUrl && (
-                  <a 
-                    href={project.repoUrl} 
-                    target="_blank" 
+                  <a
+                    href={project.repoUrl}
+                    target="_blank"
                     rel="noopener noreferrer"
                   >
                     <Button variant="ghost" size="lg" className="w-full sm:w-auto">
@@ -144,7 +144,7 @@ export const ProjectDetail: React.FC = () => {
                 <Card>
                   <CardContent className="p-8">
                     <h2 className="text-2xl font-semibold mb-6">Sobre o Projeto</h2>
-                    
+
                     <div className="space-y-6">
                       <div>
                         <h3 className="text-lg font-semibold mb-3">Descrição</h3>
@@ -153,25 +153,25 @@ export const ProjectDetail: React.FC = () => {
                         </p>
                       </div>
 
-                      <div>
-                        <h3 className="text-lg font-semibold mb-3">Objetivos</h3>
-                        <p className="text-muted-foreground leading-relaxed">
-                          Este projeto foi desenvolvido com foco em demonstrar habilidades técnicas 
-                          e resolver problemas reais. Através de uma abordagem didática e prática, 
-                          busca-se criar soluções eficientes e escaláveis.
-                        </p>
-                      </div>
+                      {project.objectives && (
+                        <div>
+                          <h3 className="text-lg font-semibold mb-3">Objetivos</h3>
+                          <p className="text-muted-foreground leading-relaxed">
+                            {project.objectives}
+                          </p>
+                        </div>
+                      )}
 
-                      <div>
-                        <h3 className="text-lg font-semibold mb-3">Funcionalidades</h3>
-                        <ul className="text-muted-foreground space-y-2">
-                          <li>• Interface intuitiva e responsiva</li>
-                          <li>• Arquitetura escalável e bem estruturada</li>
-                          <li>• Integração com APIs e serviços externos</li>
-                          <li>• Testes automatizados e documentação completa</li>
-                          <li>• Deploy automatizado e CI/CD</li>
-                        </ul>
-                      </div>
+                      {project.features && project.features.length > 0 && (
+                        <div>
+                          <h3 className="text-lg font-semibold mb-3">Funcionalidades</h3>
+                          <ul className="text-muted-foreground space-y-2">
+                            {project.features.map((feature) => (
+                              <li key={feature}>• {feature}</li>
+                            ))}
+                          </ul>
+                        </div>
+                      )}
                     </div>
                   </CardContent>
                 </Card>
@@ -191,7 +191,7 @@ export const ProjectDetail: React.FC = () => {
                     </div>
                     <div className="flex flex-wrap gap-2">
                       {project.techs.map((tech) => (
-                        <span 
+                        <span
                           key={tech}
                           className="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-medium"
                         >
@@ -217,22 +217,20 @@ export const ProjectDetail: React.FC = () => {
                           <StatusBadge status={project.status} />
                         </div>
                       </div>
-                      
-                      <div>
-                        <label className="text-sm text-muted-foreground">Tipo</label>
-                        <p className="font-medium">
-                          {project.techs.includes('React') ? 'Frontend' : 
-                           project.techs.includes('Spring Boot') ? 'Backend' : 
-                           'Full Stack'}
-                        </p>
-                      </div>
+
+                      {project.type && (
+                        <div>
+                          <label className="text-sm text-muted-foreground">Tipo</label>
+                          <p className="font-medium">{project.type}</p>
+                        </div>
+                      )}
 
                       {project.repoUrl && (
                         <div>
                           <label className="text-sm text-muted-foreground">Repositório</label>
-                          <a 
-                            href={project.repoUrl} 
-                            target="_blank" 
+                          <a
+                            href={project.repoUrl}
+                            target="_blank"
                             rel="noopener noreferrer"
                             className="block text-primary hover:underline"
                           >
@@ -244,9 +242,9 @@ export const ProjectDetail: React.FC = () => {
                       {project.demoUrl && (
                         <div>
                           <label className="text-sm text-muted-foreground">Demo</label>
-                          <a 
-                            href={project.demoUrl} 
-                            target="_blank" 
+                          <a
+                            href={project.demoUrl}
+                            target="_blank"
                             rel="noopener noreferrer"
                             className="block text-primary hover:underline"
                           >

@@ -2,6 +2,7 @@
   {
     "id": 1,
     "slug": "julio-pizzaria",
+    "type": "Front-end",
     "title": "Página web da Julio Pizzaria",
     "description": "Protótipo de uma Landing Page de uma pizzaria",
     "techs": [
@@ -11,26 +12,36 @@
     "image": "/projects/logo-julio-pizzaria.png",
     "background": "#2A0D0A",
     "imageScale": 1.5,
+    "detailImageScale": 1.5,
+    "objectives": "",
+    "features": [],
     "demoUrl": "https://julio-pizzaria-app-zeta.vercel.app/"
   },
   {
     "id": 2,
     "slug": "rei-dedetizadora",
+    "type": "Front-end",
     "title": "Rei dedetizadora",
     "description": "Landing page web para a empresa Rei dedetizadora.",
     "techs": [
-      "Node.js",
       "TypeScript"
     ],
     "status": "concluido",
     "image": "/projects/reiLogo.png",
     "background": "gray",
     "imageScale": 1,
+    "detailImageScale": 1,
+    "objectives": "Esta Landing Page foi desenvolvida com o objetivo de divulgar via website a empresa Rei Dedetizadora.",
+    "features": [
+      "Interface intuitiva e responsiva",
+      "Integração com APIs e serviços externos"
+    ],
     "demoUrl": "https://reidedetizadora.com.br"
   },
   {
     "id": 3,
     "slug": "controlador-industrial",
+    "type": "Full Stack",
     "title": "Controlador Industrial",
     "description": "Protótipo de controlador para monitorar processos e equipamentos.",
     "techs": [
@@ -41,6 +52,9 @@
     "image": "/projects/lightproject.png",
     "background": "",
     "imageScale": 1,
+    "detailImageScale": 1,
+    "objectives": "",
+    "features": [],
     "repoUrl": "https://github.com/seuusuario/controlador-industrial",
     "demoUrl": null
   }

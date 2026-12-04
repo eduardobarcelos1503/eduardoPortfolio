@@ -17,10 +17,14 @@ export interface Project {
   title: string;
   description: string;
   techs: string[];
+  type?: string;
   status: 'concluido' | 'em_andamento';
   image: string;
   background?: string;
   imageScale?: number;
+  detailImageScale?: number;
+  objectives?: string;
+  features?: string[];
   repoUrl?: string;
   demoUrl?: string;
 }
