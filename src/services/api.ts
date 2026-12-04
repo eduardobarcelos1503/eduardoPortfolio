@@ -19,6 +19,7 @@ export interface Project {
   techs: string[];
   status: 'concluido' | 'em_andamento';
   image: string;
+  background?: string;
   repoUrl?: string;
   demoUrl?: string;
 }

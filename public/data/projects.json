@@ -4,9 +4,13 @@
     "slug": "iot-home-system",
     "title": "Sistema IoT para Casas",
     "description": "Exemplo de projeto que integra sensores e atuadores para automação residencial.",
-    "techs": ["Arduino", "React"],
+    "techs": [
+      "Arduino",
+      "React"
+    ],
     "status": "em_andamento",
-    "image": "/src/assets/lightproject.png",
+    "image": "/projects/lightproject.png",
+    "background": "",
     "repoUrl": "https://github.com/seuusuario/iot-home-system",
     "demoUrl": null
   },
@@ -15,9 +19,13 @@
     "slug": "rei-dedetizadora",
     "title": "Rei dedetizadora",
     "description": "Landing page web para a empresa Rei dedetizadora.",
-    "techs": ["Node.js", "TypeScript"],
+    "techs": [
+      "Node.js",
+      "TypeScript"
+    ],
     "status": "concluido",
-    "image": "/src/assets/reiLogo.png",
+    "image": "/projects/reiLogo.png",
+    "background": "gray",
     "repoUrl": "https://github.com/seuusuario/gerenciador-projetos",
     "demoUrl": "https://reidedetizadora.com.br"
   },
@@ -26,9 +34,13 @@
     "slug": "controlador-industrial",
     "title": "Controlador Industrial",
     "description": "Protótipo de controlador para monitorar processos e equipamentos.",
-    "techs": ["Python", "Raspberry Pi"],
+    "techs": [
+      "Python",
+      "Raspberry Pi"
+    ],
     "status": "em_andamento",
-    "image": "/src/assets/lightproject.png",
+    "image": "/projects/lightproject.png",
+    "background": "",
     "repoUrl": "https://github.com/seuusuario/controlador-industrial",
     "demoUrl": null
   }

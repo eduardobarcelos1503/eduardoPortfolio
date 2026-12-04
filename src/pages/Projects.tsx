@@ -86,9 +86,9 @@ export const Projects: React.FC = () => {
                   transition={{ duration: 0.8, delay: index * 0.1 }}
                 >
                   <Card variant="project" className="h-full group">
-                    <div className="aspect-video bg-gradient-to-br from-primary/20 to-secondary/20 flex items-center justify-center overflow-hidden">
+                    <div className="aspect-video bg-gradient-to-br from-primary/20 to-secondary/20 flex items-center justify-center overflow-hidden" style={{ background: project.background }}>
                       <img 
-                        src={lightprojectImage} 
+                        src={project.image || lightprojectImage} 
                         alt={project.title} 
                         className="w-20 h-20 opacity-60 group-hover:scale-110 transition-transform duration-300"
                       />

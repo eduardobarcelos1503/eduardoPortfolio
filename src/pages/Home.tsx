@@ -18,14 +18,14 @@ import WaterShurikenCards from '../components/ui/WaterShurikenCards';
 export const Home: React.FC = () => {
   const [posts, setPosts] = useState<Post[]>([]);
   const [projects, setProjects] = useState<Project[]>([]);
- 
+
   useEffect(() => {
     const loadData = async () => {
       const [postsData, projectsData] = await Promise.all([
         apiService.listPosts(),
         apiService.listProjects(),
       ]);
-      
+
       setPosts(postsData.slice(0, 3)); // Show only first 3
       setProjects(projectsData.slice(0, 3)); // Show only first 3
     };
@@ -43,9 +43,9 @@ export const Home: React.FC = () => {
             transition={{ duration: 0.8 }}
             className="flex justify-center"
           >
-            <img 
-              src={logoImageEB} 
-              alt="FC Creative Space" 
+            <img
+              src={logoImageEB}
+              alt="FC Creative Space"
               className="h-32 w-auto md:h-40 fc-glow"
             />
           </motion.div>
@@ -90,7 +90,7 @@ export const Home: React.FC = () => {
                   alt="Foto de perfil"
                   className="rounded-2xl shadow-2xl max-w-sm w-full"
                 />
-                
+
               </div>
             </motion.div>
             <motion.div
@@ -100,17 +100,18 @@ export const Home: React.FC = () => {
               className="space-y-6"
             >
               <div className="flex items-center space-x-3">
-                <img 
-                  src={rioluImage} 
-                  alt="Riolu" 
+
+                <h2 className="text-3xl font-bold fc-gradient-text">Quem sou eu</h2>
+                <img
+                  src={rioluImage}
+                  alt="Riolu"
                   className="w-15 h-15"
                 />
-                <h2 className="text-3xl font-bold fc-gradient-text">Quem sou eu</h2>
               </div>
-              
+
               <div className="space-y-4 text-muted-foreground">
                 <p>
-                 Sou desenvolvedor de software e transformo suas ideias em produtos digitais que funcionam bem e são agradáveis de usar. Foco em código limpo, performance e boa experiência para o usuário. Estou sempre aprendendo e buscando novos desafios.
+                  Sou desenvolvedor de software e transformo suas ideias em produtos digitais que funcionam bem e são agradáveis de usar. Foco em código limpo, performance e boa experiência para o usuário. Estou sempre aprendendo e buscando novos desafios.
                 </p>
               </div>
 
@@ -133,9 +134,9 @@ export const Home: React.FC = () => {
             className="text-center mb-12"
           >
             <div className="flex items-center justify-center space-x-3 mb-4">
-              <img 
-                src={lightprojectImage} 
-                alt="Projetos" 
+              <img
+                src={lightprojectImage}
+                alt="Projetos"
                 className="w-8 h-8"
               />
               <h2 className="text-3xl font-bold fc-gradient-text">Projetos</h2>
@@ -150,11 +151,11 @@ export const Home: React.FC = () => {
               <div key={project.id} className="h-full">
                 <Link to={`/projects/${project.slug}`}>
                   <Card variant="project" className="h-full">
-                    <div className="aspect-video bg-gradient-to-br from-primary/20 to-secondary/20 flex items-center justify-center">
-                      <img 
-                        src={reiLogoImage} 
-                        alt={project.title} 
-                        className="w-16 h-16 opacity-60"
+                    <div className="aspect-video bg-gradient-to-br from-primary/20 to-secondary/20 flex items-center justify-center" style={{ background: project.background }}>
+                      <img
+                        src={project.image}
+                        alt={project.title}
+                        className="w-16 h-16 opacity-100"
                       />
                     </div>
                     <CardContent className="p-6">

@@ -77,9 +77,9 @@ export const ProjectDetail: React.FC = () => {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8 }}
             >
-              <div className="aspect-video bg-gradient-to-br from-primary/20 to-secondary/20 rounded-lg flex items-center justify-center">
+              <div className="aspect-video bg-gradient-to-br from-primary/20 to-secondary/20 rounded-lg flex items-center justify-center" style={{ background: project.background }}>
                 <img 
-                  src={lightprojectImage} 
+                  src={project.image || lightprojectImage} 
                   alt={project.title} 
                   className="w-32 h-32 opacity-60"
                 />

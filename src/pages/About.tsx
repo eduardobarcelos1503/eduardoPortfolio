@@ -20,10 +20,10 @@ const skills = [
 
 const experiences = [
   {
-    title: 'Desenvolvedora Full Stack',
-    company: 'Tech Company',
-    period: '2022 - Presente',
-    description: 'Desenvolvimento de aplicações web escaláveis usando React, Node.js e cloud computing.',
+    title: 'Competidor World Skills',
+    company: 'SENAI',
+    period: '2024',
+    description: 'Desenvolvimento de aplicações mobile',
   },
   {
     title: 'Desenvolvedora Backend',
@@ -92,14 +92,14 @@ export const About: React.FC = () => {
               className="space-y-6"
             >
               <div className="flex items-center space-x-3">
-                <img 
-                  src={coffeeImage} 
-                  alt="Coffee" 
+                <img
+                  src={coffeeImage}
+                  alt="Coffee"
                   className="w-10 h-10"
                 />
                 <h1 className="text-4xl font-bold fc-gradient-text">Titulo </h1>
               </div>
-              
+
               <div className="space-y-4 text-muted-foreground text-lg">
                 <p>
                   Aqui você pode contar sobre sua trajetória, experiências e valores
