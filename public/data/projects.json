@@ -1,18 +1,17 @@
 [
   {
     "id": 1,
-    "slug": "iot-home-system",
-    "title": "Sistema IoT para Casas",
-    "description": "Exemplo de projeto que integra sensores e atuadores para automação residencial.",
+    "slug": "julio-pizzaria",
+    "title": "Página web da Julio Pizzaria",
+    "description": "Protótipo de uma Landing Page de uma pizzaria",
     "techs": [
-      "Arduino",
       "React"
     ],
     "status": "em_andamento",
-    "image": "/projects/lightproject.png",
-    "background": "",
-    "repoUrl": "https://github.com/seuusuario/iot-home-system",
-    "demoUrl": null
+    "image": "/projects/logo-julio-pizzaria.png",
+    "background": "#2A0D0A",
+    "imageScale": 1.5,
+    "demoUrl": "https://julio-pizzaria-app-zeta.vercel.app/"
   },
   {
     "id": 2,
@@ -26,7 +25,7 @@
     "status": "concluido",
     "image": "/projects/reiLogo.png",
     "background": "gray",
-    "repoUrl": "https://github.com/seuusuario/gerenciador-projetos",
+    "imageScale": 1,
     "demoUrl": "https://reidedetizadora.com.br"
   },
   {
@@ -41,6 +40,7 @@
     "status": "em_andamento",
     "image": "/projects/lightproject.png",
     "background": "",
+    "imageScale": 1,
     "repoUrl": "https://github.com/seuusuario/controlador-industrial",
     "demoUrl": null
   }

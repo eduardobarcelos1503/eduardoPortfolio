@@ -91,6 +91,7 @@ export const Projects: React.FC = () => {
                         src={project.image || lightprojectImage} 
                         alt={project.title} 
                         className="w-20 h-20 opacity-60 group-hover:scale-110 transition-transform duration-300"
+                        style={{ width: `${5 * (project.imageScale ?? 1)}rem`, height: `${5 * (project.imageScale ?? 1)}rem`, objectFit: 'contain' }}
                       />
                     </div>
                     

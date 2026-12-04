@@ -82,6 +82,7 @@ export const ProjectDetail: React.FC = () => {
                   src={project.image || lightprojectImage} 
                   alt={project.title} 
                   className="w-32 h-32 opacity-60"
+                        style={{ width: `${8 * (project.imageScale ?? 1)}rem`, height: `${8 * (project.imageScale ?? 1)}rem`, objectFit: 'contain' }}
                 />
               </div>
             </motion.div>

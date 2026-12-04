@@ -20,6 +20,7 @@ export interface Project {
   status: 'concluido' | 'em_andamento';
   image: string;
   background?: string;
+  imageScale?: number;
   repoUrl?: string;
   demoUrl?: string;
 }

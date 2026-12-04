@@ -151,11 +151,12 @@ export const Home: React.FC = () => {
               <div key={project.id} className="h-full">
                 <Link to={`/projects/${project.slug}`}>
                   <Card variant="project" className="h-full">
-                    <div className="aspect-video bg-gradient-to-br from-primary/20 to-secondary/20 flex items-center justify-center" style={{ background: project.background }}>
+                    <div className="aspect-video bg-gradient-to-br flex items-center justify-center" style={{ background: project.background }}>
                       <img
                         src={project.image}
                         alt={project.title}
                         className="w-16 h-16 opacity-100"
+                        style={{ width: `${4 * (project.imageScale ?? 1)}rem`, height: `${4 * (project.imageScale ?? 1)}rem`, objectFit: 'contain' }}
                       />
                     </div>
                     <CardContent className="p-6">
