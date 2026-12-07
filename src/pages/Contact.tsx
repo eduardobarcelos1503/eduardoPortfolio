@@ -51,6 +51,7 @@ export const Contact: React.FC = () => {
   const [errors, setErrors] = useState<FormErrors>({});
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
   const { trackEvent } = useAnalytics();
 
   const validateForm = (): boolean => {
@@ -84,9 +85,25 @@ export const Contact: React.FC = () => {
     }
 
     setIsSubmitting(true);
+    setSubmitError(null);
     
     try {
-      await new Promise(resolve => setTimeout(resolve, 1500));
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          access_key: import.meta.env.VITE_WEB3FORMS_KEY,
+          subject: `Nova mensagem do portfólio - ${formData.name}`,
+          from_name: 'Portfólio Eduardo Barcelos',
+          name: formData.name,
+          email: formData.email,
+          message: formData.message,
+        }),
+      });
+      const result = await response.json();
+      if (!response.ok || !result.success) {
+        throw new Error(result.message || 'Falha ao enviar');
+      }
       
       trackEvent('contact_form_submit', {
         name: formData.name,
@@ -98,6 +115,7 @@ export const Contact: React.FC = () => {
       setFormData({ name: '', email: '', message: '' });
     } catch (error) {
       console.error('Error submitting form:', error);
+      setSubmitError('Não foi possível enviar sua mensagem. Tente novamente ou use as outras formas de contato.');
     } finally {
       setIsSubmitting(false);
     }
@@ -244,6 +262,10 @@ export const Contact: React.FC = () => {
                         <p className="text-red-500 text-sm mt-1">{errors.message}</p>
                       )}
                     </div>
+
+                    {submitError && (
+                      <p className="text-red-500 text-sm">{submitError}</p>
+                    )}
 
                     <Button 
                       type="submit" 
