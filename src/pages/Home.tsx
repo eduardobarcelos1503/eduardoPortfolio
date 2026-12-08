@@ -16,17 +16,14 @@ import reiLogoImage from '../assets/reiLogo.png';
 import WaterShurikenCards from '../components/ui/WaterShurikenCards';
 
 export const Home: React.FC = () => {
-  const [posts, setPosts] = useState<Post[]>([]);
   const [projects, setProjects] = useState<Project[]>([]);
 
   useEffect(() => {
     const loadData = async () => {
-      const [postsData, projectsData] = await Promise.all([
-        apiService.listPosts(),
+      const [projectsData] = await Promise.all([
         apiService.listProjects(),
       ]);
 
-      setPosts(postsData.slice(0, 3)); // Show only first 3
       setProjects(projectsData.slice(0, 3)); // Show only first 3
     };
 

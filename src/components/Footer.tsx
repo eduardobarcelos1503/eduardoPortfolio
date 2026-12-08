@@ -20,7 +20,6 @@ const socialLinks = [
 
 const footerLinks = [
   { name: 'Home', href: '/' },
-  { name: 'Blog', href: '/blog' },
   { name: 'Projetos', href: '/projects' },
 ];
 
@@ -31,9 +30,9 @@ export const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div className="space-y-4">
             <Link to="/" className="flex items-center">
-              <img 
-                src={logoImage} 
-                alt="FC Creative Space" 
+              <img
+                src={logoImage}
+                alt="FC Creative Space"
                 className="h-8 w-auto"
               />
             </Link>
