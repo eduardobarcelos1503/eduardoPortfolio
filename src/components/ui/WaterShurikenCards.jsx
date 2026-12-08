@@ -18,9 +18,10 @@ function Shuriken({ rotation = 0 }) {
  * Envolve uma lista de cards: quando a seção entra na tela, um shuriken de água
  * atravessa da esquerda para a direita revelando os cards em sequência (uma vez).
  */
-export default function WaterShurikenCards({ children, className = '', duration = 3600 }) {
+export default function WaterShurikenCards({ children, className = '', itemClassName = '', duration = 3600 }) {
   const items = Children.toArray(children)
   const ref = useRef(null)
+  const itemRefs = useRef([])
   // Obs.: não respeita 'prefers-reduced-motion' de propósito (Windows com "Efeitos de animação" desligado bloqueava a animação)
   const reduced = false
   const [started, setStarted] = useState(false)
@@ -67,9 +68,9 @@ export default function WaterShurikenCards({ children, className = '', duration 
   return <div ref={ref} className="relative">
     <div className={className}>
       {items.map((child, index) => {
-        // Centro final do card (em %). Em 1 coluna (mobile) todos ficam no centro.
-        const cols = width < 768 ? 1 : n
-        const center = cols === 1 ? 50 : (index + 0.5) / n * 100
+        // Centro final do card (em %), medido na posição real (funciona em grade ou carrossel)
+        const el = itemRefs.current[index]
+        const center = el ? (el.offsetLeft + el.offsetWidth / 2) / width * 100 : (index + 0.5) / n * 100
         // O card fica "preso" logo atrás da shuriken até ela passar do seu lugar
         const lag = 12
         const gap = Math.min(0, position - lag - center) // % (negativo = ainda sendo puxado)
@@ -77,7 +78,7 @@ export default function WaterShurikenCards({ children, className = '', duration 
         const caught = clamp((position - lag + 30) / 30) // começa a aparecer quando a shuriken se aproxima
         const opacity = started ? clamp((position - lag - (center - 60)) / 25) : 0
         const pulling = gap < 0 ? 1 : 0
-        return <div key={child.key ?? index} style={{
+        return <div key={child.key ?? index} ref={(node) => { itemRefs.current[index] = node }} className={itemClassName} style={{
           opacity: progress >= 1 ? 1 : opacity * caught,
           visibility: opacity > 0 || progress >= 1 ? 'visible' : 'hidden',
           transform: progress >= 1 ? undefined : `translateX(${offsetPx}px) rotate(${pulling * -4}deg) scale(${0.9 + 0.1 * (1 - pulling)})`,

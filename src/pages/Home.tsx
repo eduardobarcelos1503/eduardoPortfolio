@@ -143,7 +143,10 @@ export const Home: React.FC = () => {
             </p>
           </motion.div>
 
-          <WaterShurikenCards className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+          <WaterShurikenCards
+            className="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-4 mb-8 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-3 md:gap-6 md:overflow-visible md:pb-0"
+            itemClassName="shrink-0 w-[85%] snap-center md:w-auto"
+          >
             {projects.map((project) => (
               <div key={project.id} className="h-full">
                 <Link to={`/projects/${project.slug}`}>
