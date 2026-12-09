@@ -13,7 +13,7 @@
     "background": "#2A0D0A",
     "imageScale": 1.5,
     "detailImageScale": 1.5,
-    "objectives": "",
+    "objectives": "Fazer uma Landing Page para uma pizzaria capaz de mostrar o cardapio, escolher as pizzas, calcular o frete e mandar o pedido pelo whatsapp",
     "features": [],
     "demoUrl": "https://julio-pizzaria-app-zeta.vercel.app/"
   },
